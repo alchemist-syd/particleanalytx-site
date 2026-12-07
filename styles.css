@@ -85,6 +85,10 @@ ul,ol{margin:0;padding-left:1.3em}
 .inv h1,.inv h2,.inv h3,.inv h4{color:var(--white)}
 .inv a{color:var(--chartreuse-400)}
 .inv a:hover{color:var(--chartreuse-200)}
+.inv .mute,.inv .eyebrow{color:var(--turquoise-300)}
+.inv .lead{color:var(--emerald-200)}
+.inv .card{color:var(--fg)}
+.inv .card .h3,.inv .card .h4{color:var(--emerald-900)}
 .deep{background:var(--emerald-950);color:var(--emerald-200)}
 .deep h1,.deep h2,.deep h3,.deep h4{color:var(--white)}
 
@@ -138,9 +142,9 @@ a.card:hover{color:inherit}
 
 /* ── Stats ribbon ── */
 .stat{text-align:center;padding:clamp(20px,3vw,36px) 12px}
-.stat strong{display:block;font-size:clamp(1.75rem,3vw,2.5rem);font-weight:900;color:var(--emerald-900)}
+.stat strong,.stat b{display:block;font-size:clamp(1.75rem,3vw,2.5rem);font-weight:900;color:var(--emerald-900)}
 .stat em{display:block;width:32px;height:3px;background:var(--accent);margin:8px auto 10px;border-radius:2px;font-style:normal}
-.stat span{font-size:.8125rem;color:var(--mute);font-weight:500}
+.stat span{display:block;font-size:.8125rem;color:var(--mute);font-weight:500;margin-top:4px}
 
 /* ── Steps (numbered) ── */
 .steps{counter-reset:steps;list-style:none;padding-left:0}
@@ -188,6 +192,10 @@ a.card:hover{color:inherit}
 .g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
 .g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
 .g4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.gc{justify-content:center}
+.gc.g2{grid-template-columns:repeat(auto-fill,minmax(280px,380px))}
+.gc.g3{grid-template-columns:repeat(auto-fill,minmax(260px,340px))}
+.gc.g4{grid-template-columns:repeat(auto-fill,minmax(220px,280px))}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,4vw,64px);align-items:center}
 @media(max-width:760px){.split{grid-template-columns:1fr}}
 
@@ -198,7 +206,7 @@ a.card:hover{color:inherit}
 .hdr--dark{background:rgba(5,46,40,.92);border-bottom-color:rgba(167,243,208,.12)}
 .bar{display:flex;align-items:center;justify-content:space-between;max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter);height:64px}
 .logo{display:flex;align-items:center;flex-shrink:0}
-.logo img{height:36px;width:auto}
+.logo img{height:72px;width:auto}
 .nav{display:flex;align-items:center;gap:4px;list-style:none;margin:0;padding:0;font-size:.875rem;font-weight:500}
 .nav > li{position:relative}
 .nav > li > a{display:flex;align-items:center;gap:4px;padding:8px 14px;border-radius:var(--radius);color:var(--grey-700);transition:color .15s,background .15s}
